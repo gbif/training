@@ -1,8 +1,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: gbif-training-courses\n"
-"POT-Creation-Date: 2026-10-30 10:05+0000\n"
-"PO-Revision-Date: 2026-10-30 10:18\n"
+"POT-Creation-Date: 2026-10-30 11:17+0000\n"
+"PO-Revision-Date: 2026-12-14 16:33\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
@@ -318,7 +318,7 @@ msgstr "&nbsp;"
 
 #. type: Title ==
 #: en/data-mobilization/modules/ROOT/pages/management.adoc:580
-#: en/data-mobilization/modules/ROOT/pages/publishing.adoc:257
+#: en/data-mobilization/modules/ROOT/pages/publishing.adoc:262
 #: en/epn/modules/ROOT/pages/participant-process.adoc:6
 #: en/grscicoll/modules/ROOT/pages/entities.adoc:79
 #: en/grscicoll/modules/ROOT/pages/external-sources.adoc:51
@@ -337,7 +337,7 @@ msgstr "回顧"
 
 #. type: delimited block =
 #: en/data-mobilization/modules/ROOT/pages/management.adoc:585
-#: en/data-mobilization/modules/ROOT/pages/publishing.adoc:262
+#: en/data-mobilization/modules/ROOT/pages/publishing.adoc:267
 #: en/foundations/modules/ROOT/pages/foundations-review.adoc:6
 #: en/intro-to-gbif/modules/ROOT/pages/about-gbif.adoc:488
 #: en/intro-to-gbif/modules/ROOT/pages/community-of-practice.adoc:172
@@ -349,7 +349,7 @@ msgstr "請利用以下測驗評估自己對本單元所涵蓋概念的掌握程
 
 #. type: delimited block =
 #: en/data-mobilization/modules/ROOT/pages/management.adoc:587
-#: en/data-mobilization/modules/ROOT/pages/publishing.adoc:264
+#: en/data-mobilization/modules/ROOT/pages/publishing.adoc:269
 #: en/foundations/modules/ROOT/pages/foundations-review.adoc:8
 #: en/intro-to-gbif/modules/ROOT/pages/about-gbif.adoc:490
 #: en/intro-to-gbif/modules/ROOT/pages/community-of-practice.adoc:174
@@ -774,91 +774,91 @@ msgstr "為了讓各位了解這種彙總搜尋對使用者而言會是什麼樣
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:65
 msgid "That will show you an overall description of the species and the GBIF occurrence distribution. But you would usually go to the occurrence record page, where you would apply further filters."
-msgstr ""
+msgstr "物種頁面會呈現該物種的概述，以及在GBIF上出現紀錄的分布狀況，但你通常還會進一步到出現紀錄頁面，套用更多篩選條件。"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:67
 msgid "In this case, I'm saying I only want records that are from 2020 to 2022, I think. And I also say that it has to be in the continent of Europe."
-msgstr ""
+msgstr "這裡我把條件設定為只要2020到2022年、且地點限定在歐洲的紀錄。"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:69
 msgid "So I've narrowed down my search and I click download, where I have to choose different options. In this case, I'm choosing the simple option."
-msgstr ""
+msgstr "這樣我就縮小了搜尋範圍，接著點選下載，此時需要選擇不同的選項。在此例中，我選擇的是簡易選項。"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:71
 msgid "But you can also see other information, such as known issues for the data, which might be something you should look into if you want to apply further filters for your download, if you don't want that data included."
-msgstr ""
+msgstr "你還能看到其他資訊，例如該資料的已知問題，如果你想進一步篩選、排除某些資料，這些資訊會很有幫助。"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:73
 msgid "So in your GBIF user profile, you can see all the downloads you ever created."
-msgstr ""
+msgstr "在你的GBIF個人帳號頁面，可以看到自己建立過的所有下載紀錄。"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:75
 msgid "In this case, I'm showing you the one I just created, the filters. But you will also see that 927 data sets contributed to this aggregated search."
-msgstr ""
+msgstr "這裡顯示的就是我剛建立的這筆下載及其篩選條件，你會發現，這次聚合搜尋總共有927個資料集參與貢獻。"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:77
 msgid "So quite a varied source contributed with data. This matters because that has an impact of what will actually be in the data you download."
-msgstr ""
+msgstr "資料來源非常多元，這點很重要，因為它會影響你下載的資料實際包含哪些內容。"
 
 #. type: Target for macro image
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:78
 #, no-wrap
 msgid "intro-to-gbif::how-data-is-shared_Slide5.png"
-msgstr ""
+msgstr "intro-to-gbif::how-data-is-shared_Slide5.png"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:81
 #, no-wrap
 msgid "*Slide 5 - Reviewing a download*\n"
-msgstr ""
+msgstr "*投影片5－檢視下載內容*\n"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:83
 msgid "So this is an example of that simple download I just created, where in the simple download, you have less fields available, less columns. But if you did the full Darwin Core archive download, you would have many fields to search from. But you will notice that there's some of these fields that appear to be empty, where we don't have any values. But as you can see, as I'm showing you now, you do actually do have some locality information shared by some publishers."
-msgstr ""
+msgstr "這是我剛建立的簡易下載範例：簡易下載的欄位比較少。如果改選完整的達爾文核心封存檔下載，欄位會多很多，但你會發現部分欄位是空的、沒有數值；不過也能看到，確實有發布者提供了地點相關資訊。"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:85
 msgid "So that means that some publishers might be sharing data while others don't. And that can matter for your analysis."
-msgstr ""
+msgstr "這代表有些發布者會提供特定資料，有些則不會，這對你的分析可能有影響。"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:87
 msgid "So for example, individual count, which can give you an idea about the abundance of the species, might not necessarily be filled out by some publishers, but is filled out by others."
-msgstr ""
+msgstr "舉例來說，個體數量欄位可以反映物種的豐度，但不是每個發布者都會填寫，有些有填、有些沒有。"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:89
 msgid "And as I mentioned, if you have the full Darwin Core archive download, where you have many more columns, you will see a much more patchy data set, which matters for how you post-process your data."
-msgstr ""
+msgstr "就像前面提到的，下載完整的達爾文核心封存檔時欄位更多，但資料也會更零散不全，這會影響你後續處理資料的方式。"
 
 #. type: Target for macro image
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:90
 #, no-wrap
 msgid "intro-to-gbif::how-data-is-shared_Slide6.png"
-msgstr ""
+msgstr "intro-to-gbif::how-data-is-shared_Slide6.png"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:93
 #, no-wrap
 msgid "*Slide 6 - To which extent is there content in the fields you download?*\n"
-msgstr ""
+msgstr "*投影片6－下載欄位的填寫比例有多少？*\n"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:95
 msgid "If we go to a little more into detail of which content you can expect from the data you download on GBIF, I just give you some general ideas of some of the fields that you could download."
-msgstr ""
+msgstr "接下來稍微深入看看，從GBIF下載的資料裡大概會有哪些內容，我舉幾個常見欄位的例子。"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:97
 msgid "The GBIF ID, which we apply to the record that is shared with GBIF, is always 100%. You always get all the GBIF IDs for your data. But if you are looking for habitat information, if you look across all occurrence records on GBIF, only around 7% have data in that field."
-msgstr ""
+msgstr "GBIF ID是套用在每筆與GBIF共享的紀錄上，永遠是100%齊全，每筆資料都會有GBIF ID。但如果你要找棲地資訊，縱觀所有出現紀錄，這個欄位有填寫資料的大約只有7%。"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:99

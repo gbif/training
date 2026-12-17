@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gbif-training-courses\n"
 "POT-Creation-Date: 2026-04-11 11:49+0000\n"
-"PO-Revision-Date: 2026-10-28 11:08\n"
+"PO-Revision-Date: 2026-12-14 05:23\n"
 "Last-Translator: \n"
 "Language-Team: French\n"
 "Language: fr_FR\n"
@@ -163,7 +163,7 @@ msgstr "- [x] altéré\n"
 #. type: Plain text
 #: en/data-use/modules/ROOT/pages/course-review.adoc:81
 msgid "Which of the following data quality checks cannot be performed automatically by GBIF?"
-msgstr ""
+msgstr "Lequel des contrôles de la qualité des données suivants ne peut pas être effectué automatiquement par le GBIF?"
 
 #. type: delimited block .
 #: en/data-use/modules/ROOT/pages/course-review.adoc:88
@@ -172,13 +172,16 @@ msgid "- [ ] Duplicate publication of the same occurrence\n"
 "- [ ] Coordinate inversions\n"
 "- [ ] Missing higher taxonomy\n"
 "- [x] Incorrect identification of a taxon\n"
-msgstr ""
+msgstr "- [ ] Publication en double du même événement\n"
+"- [ ] Inversion des coordonnées\n"
+"- [ ] Absence de rang taxonomique supérieur\n"
+"- [x] Identification erronée d’un taxon\n"
 
 #.  Question 10
 #. type: Plain text
 #: en/data-use/modules/ROOT/pages/course-review.adoc:91
 msgid "Which of the following is not an issue flag?"
-msgstr ""
+msgstr "Lequel des éléments suivants n’est pas un indicateur de problème?"
 
 #. type: delimited block .
 #: en/data-use/modules/ROOT/pages/course-review.adoc:98
@@ -187,5 +190,8 @@ msgid "- [ ] Country coordinate mismatch\n"
 "- [ ] Taxon match fuzzy\n"
 "- [ ] Basis of record invalid\n"
 "- [x] Outside native range\n"
-msgstr ""
+msgstr "- [ ] Incohérence entre le pays et les coordonnées\n"
+"- [ ] Correspondance approximative du taxon\n"
+"- [ ] Base de l’enregistrement invalide\n"
+"- [x] Hors de l’aire de répartition naturelle\n"
 
