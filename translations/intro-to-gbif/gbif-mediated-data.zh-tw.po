@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gbif-training-courses\n"
 "POT-Creation-Date: 2026-10-30 11:17+0000\n"
-"PO-Revision-Date: 2026-12-14 16:33\n"
+"PO-Revision-Date: 2026-12-19 15:13\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
@@ -863,81 +863,81 @@ msgstr "GBIF ID是套用在每筆與GBIF共享的紀錄上，永遠是100%齊全
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:99
 msgid "Individual counts have quite high numbers, as well as state and province, but be mindful that this is because of birds. The biggest group of data we have on GBIF is coming from birds, so they really up how much data we actually have available. So it can be quite group specific."
-msgstr ""
+msgstr "個體數量以及州省的填寫比例相當高，但請留意，這是因為鳥類資料的影響。我們在GBIF上最大的資料群組就是鳥類，所以它們大幅拉高了我們實際擁有的資料量。因此這可能與特定群組高度相關。"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:101
 msgid "So if you're looking for insects, you might find that the percentage of values that are actually covered is quite low."
-msgstr ""
+msgstr "如果你查的是昆蟲類資料，可能會發現有填寫資料的比例相當低。"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:103
 msgid "With scientific name, it's pretty good."
-msgstr ""
+msgstr "就學名而言，填寫比例相當不錯。"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:105
 msgid "For the depth, if you're looking into marine occurrences, very few publishers actually share that data."
-msgstr ""
+msgstr "深度欄位則不同，如果你查詢海洋出現紀錄，真正會填寫這項資料的發布者很少。"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:107
 msgid "The same for elevation, and life stage is only 9%."
-msgstr ""
+msgstr "海拔也是如此，而生活階段則只有9%。"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:109
 msgid "Most of our publishers do provide some sort of temporal data, but that could be just in the form of year."
-msgstr ""
+msgstr "大多數發布者都會提供某種形式的時間資料，但往往只到年份這個層級。"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:111
 msgid "So just be mindful of that when you use your data."
-msgstr ""
+msgstr "所以使用資料時，務必留意這一點。"
 
 #. type: Target for macro image
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:112
 #, no-wrap
 msgid "intro-to-gbif::how-data-is-shared_Slide7.png"
-msgstr ""
+msgstr "intro-to-gbif::how-data-is-shared_Slide7.png"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:115
 #, no-wrap
 msgid "*Slide 7 - Data standards*\n"
-msgstr ""
+msgstr "*第 7 張投影片 - 資料標準*\n"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:117
 msgid "So I'm going to talk a bit about the data standards that are behind what you see on GBIF. As you noticed, the columns have quite specific names. These names and fields are defined by data standards, which are maintained by a global biodiversity community."
-msgstr ""
+msgstr "接下來稍微聊聊GBIF背後的資料標準。你會發現欄位名稱都很固定、很明確，這些名稱與欄位是由全球生物多樣性社群共同維護的資料標準所定義的。"
 
 #. type: Target for macro image
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:118
 #, no-wrap
 msgid "intro-to-gbif::how-data-is-shared_Slide8.png"
-msgstr ""
+msgstr "intro-to-gbif::how-data-is-shared_Slide8.png"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:121
 #, no-wrap
 msgid "*Slide 8 - Darwin Core Archive (DwC-A)*\n"
-msgstr ""
+msgstr "*投影片8－達爾文核心集檔案格式 (DwC-A)*\n"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:123
 msgid "So most of the data shared with GBIF is usually within a Darwin Core archive, as I also mentioned earlier. And the publishers sharing data with GBIF have to map their data to this Darwin Core standard."
-msgstr ""
+msgstr "就像前面提到的，大多數與GBIF共享的資料都是以達爾文核心集檔案格式的形式呈現。發布者在分享資料時，必須把自己的資料對應到達爾文核心這個標準。"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:125
 msgid "It's maintained by the Biodiversity Information Standards, also called TDWG."
-msgstr ""
+msgstr "這個標準由生物多樣性資訊標準負責維護，也稱為TDWG。"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:127
 msgid "And those data standards define the field name, as I mentioned, and they also sometimes define the value content that could be like a controlled vocabulary or some sort of normalized value that people should use when they share their data."
-msgstr ""
+msgstr "這些資料標準不只定義欄位名稱，有時也會規定欄位內容應採用的值，例如一套控制詞彙或某種標準化格式，供大家在分享資料時遵循。"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:129
