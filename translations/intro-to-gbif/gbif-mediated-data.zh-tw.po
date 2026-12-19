@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gbif-training-courses\n"
 "POT-Creation-Date: 2026-10-30 11:17+0000\n"
-"PO-Revision-Date: 2026-12-19 15:13\n"
+"PO-Revision-Date: 2026-12-19 16:09\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
@@ -937,76 +937,76 @@ msgstr "這個標準由生物多樣性資訊標準負責維護，也稱為TDWG�
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:127
 msgid "And those data standards define the field name, as I mentioned, and they also sometimes define the value content that could be like a controlled vocabulary or some sort of normalized value that people should use when they share their data."
-msgstr "這些資料標準不只定義欄位名稱，有時也會規定欄位內容應採用的值，例如一套控制詞彙或某種標準化格式，供大家在分享資料時遵循。"
+msgstr "這些資料標準不只定義欄位名稱，有時也會規定欄位內容應採用的值，例如一套控制詞彙或某種標準化格式，供大家在分享資料時採用。"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:129
 msgid "So let's say you're a publisher, you're completely new to data standards and publishing on GBIF. You might have a spreadsheet saying that you have a name, you have a count of how many of that species you saw, and some general notes about what you found."
-msgstr ""
+msgstr "假設你是剛接觸資料標準與GBIF發布流程的發布者，手邊可能有一份試算表，記錄了物種名稱、觀察到的數量，還有一些觀察內容的一般筆記。"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:131
 msgid "Those fields have to be called scientific name for the name, for example, individual count for the counts, and for the notes, you might want to put those in occurrence remarks or event remarks."
-msgstr ""
+msgstr "這些欄位要對應到標準名稱，例如名稱要用「學名」、數量要用「個體數量」，至於筆記，則可以放進「出現紀錄備註」或「調查活動備註」。"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:133
 msgid "The point is that you have specific fields to capture specific information."
-msgstr ""
+msgstr "重點是，每種資訊都有對應的特定欄位可以記錄。"
 
 #. type: Target for macro image
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:134
 #, no-wrap
 msgid "intro-to-gbif::how-data-is-shared_Slide9.png"
-msgstr ""
+msgstr "intro-to-gbif::how-data-is-shared_Slide9.png"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:137
 #, no-wrap
 msgid "*Slide 9 - Available fields*\n"
-msgstr ""
+msgstr "*投影片9－可用欄位*\n"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:139
 msgid "Now, the fields available for sharing on GBIF, it's dependent on the dataset class."
-msgstr ""
+msgstr "可以分享到GBIF的欄位，會依資料集類別而有所不同。"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:141
 msgid "As I mentioned, you have occurrence records. Those occurrence records is one type of dataset class on GBIF."
-msgstr ""
+msgstr "前面提到的出現紀錄，就是GBIF上其中一種資料集類別。"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:143
 msgid "So the most simple one is the metadata-only dataset, which doesn't really have any data. It's just a description of the dataset. So that could be a description of a collection or description of a field study, but where you haven't been able to digitize the data just yet."
-msgstr ""
+msgstr "最簡單的類型是「僅含詮釋資料」的資料集，其實沒有實際資料，只是對這個資料集的描述，例如描述某個典藏或某項田野調查，但資料還沒有數位化。"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:145
 msgid "Then we also have checklist datasets, which is a list of taxon names. There could be more information included, but generally, it's sharing scientific names of a given area or within a different specific scope."
-msgstr ""
+msgstr "再來是名錄資料集，也就是一份分類階層名稱的清單，雖然可能包含更多資訊，但主要是分享某個地區或特定範圍內的學名。"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:147
 msgid "And then you have occurrences, which I mentioned before, which is the evidence of a species present or a taxon present at a given date and place."
-msgstr ""
+msgstr "接著是前面提到的出現紀錄，也就是某物種或分類單元在特定日期、地點出現過的證據。"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:149
 msgid "Now, the last type of dataset class we have is the sampling events, which has a little more information because usually people have to share sampling effort and protocol, and it can allow users to assess community composition and abundance of species."
-msgstr ""
+msgstr "最後一種資料集類別是調查活動，資訊會更完整，因為通常需要說明調查努力量與調查方法，讓使用者能評估群聚組成與物種豐度。"
 
 #. type: Target for macro image
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:150
 #, no-wrap
 msgid "intro-to-gbif::how-data-is-shared_Slide10.png"
-msgstr ""
+msgstr "intro-to-gbif::how-data-is-shared_Slide10.png"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:153
 #, no-wrap
 msgid "*Slide 10 - Dataset cores*\n"
-msgstr ""
+msgstr "*投影片10－資料集核心表*\n"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:155
