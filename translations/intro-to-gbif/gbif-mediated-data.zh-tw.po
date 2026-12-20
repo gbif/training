@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gbif-training-courses\n"
 "POT-Creation-Date: 2026-10-30 11:17+0000\n"
-"PO-Revision-Date: 2026-12-20 06:53\n"
+"PO-Revision-Date: 2026-12-20 07:53\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
@@ -1095,245 +1095,245 @@ msgstr "*投影片12－詮釋資料集*\n"
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:187
 msgid "One last thing I have to mention about the data standards is that you also have a data standard called EML or Ecological Metadata Language publishers use to share information about the dataset resource in which they have all their data. So that is, for example, who was the people who was involved in maintaining, gathering the data, the overall spatial and temporal scope of the dataset, the taxonomic scope of the dataset, and any funding and project-specific information, as well as methods and design."
-msgstr ""
+msgstr "關於資料標準，最後要提的是EML（生態詮釋資料語言），發布者會用它來說明整份資料集的相關資訊，例如由誰負責維護與蒐集資料、資料集的整體時空範圍、分類學範圍，以及經費、專案相關資訊，還有調查方法與設計。"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:189
 msgid "So that's another standard which is not part of the TDWG standard you might want to look into as well."
-msgstr ""
+msgstr "這是另一套不屬於TDWG體系的標準，值得你進一步了解。"
 
 #. type: Title ===
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:193
 #, no-wrap
 msgid "GBIF dataset classes"
-msgstr ""
+msgstr "GBIF資料集類別"
 
 #. type: Plain text
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:196
 msgid "More information on https://www.gbif.org/dataset-classes[dataset classes^] can be found on the GBIF website."
-msgstr ""
+msgstr "GBIF網站上提供更多關於https://www.gbif.org/dataset-classes[資料集類別^]的說明。"
 
 #. type: Plain text
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:198
 msgid "You might also want to explore https://data-blog.gbif.org/post/choose-dataset-type/[how to choose a dataset type^]."
-msgstr ""
+msgstr "你也可以參考https://data-blog.gbif.org/post/choose-dataset-type/[如何選擇資料集類型^]這篇說明。"
 
 #. type: Title ===
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:199
 #, no-wrap
 msgid "Taxonomy interpretation"
-msgstr ""
+msgstr "分類學詮釋"
 
 #. type: Plain text
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:202
 msgid "To facilitate searching and metric generation, all occurrence records are matched to two taxonomies:"
-msgstr ""
+msgstr "為了方便搜尋與產生指標，所有出現紀錄都會對應到兩套分類體系："
 
 #. type: Plain text
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:204
 msgid "https://www.gbif.org/dataset/7ddf754f-d193-4cc9-b351-99906754a03b[Catalogue of Life eXtended Release^] (COL XR) - This is the primary taxonomy used by GBIF."
-msgstr ""
+msgstr "https://www.gbif.org/dataset/7ddf754f-d193-4cc9-b351-99906754a03b[物種名錄擴展版^]（COL XR）－GBIF採用的主要分類體系。"
 
 #. type: Plain text
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:206
 msgid "https://www.gbif.org/dataset/d7dddbf4-2cf0-4f39-9b2a-bb099caae36c[GBIF backbone^] - This is a taxonomy that, up until recently, GBIF has been building and integrating periodically. It is primarily based on an older version of Catalogue of Life with additional taxa added in an automated way from other taxonomic datasets. The build process has now been discontinued in favour of the eXtended release of the Catalogue of Life. The GBIF Backbone will no longer be updated, but will remain available for backwards compatibility. All GBIF Backbone identifiers will be preserved and supported in the API."
-msgstr ""
+msgstr "https://www.gbif.org/dataset/d7dddbf4-2cf0-4f39-9b2a-bb099caae36c[GBIF核心資料庫^]－這是GBIF過去會定期建置與整合的分類體系，主要以較舊版本的物種名錄為基礎，並以自動化方式從其他分類資料集補入額外分類階層。這項建置流程目前已停止，改由物種名錄擴展版取代。核心資料庫不會再更新，但會繼續保留以維持向下相容，所有識別碼都會持續在API中保留並支援。"
 
 #. type: Plain text
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:208
 msgid "https://techdocs.gbif.org/en/data-processing/taxonomy-interpretation#api-support[API support for taxonomy interpretation^] along with https://techdocs.gbif.org/en/data-processing/taxonomy-interpretation#taxonomic-indexes[Taxonomic indexes^] are documented in GBIF's technical documentation."
-msgstr ""
+msgstr "GBIF技術文件中詳細說明了https://techdocs.gbif.org/en/data-processing/taxonomy-interpretation#api-support[分類詮釋的API支援^]與https://techdocs.gbif.org/en/data-processing/taxonomy-interpretation#taxonomic-indexes[分類索引^]。"
 
 #. type: Plain text
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:210
 #, no-wrap
 msgid "*Why does GBIF need taxonomy interpretation?* \n"
-msgstr ""
+msgstr "*為什麼GBIF需要分類學詮釋？*\n"
 
 #. type: Plain text
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:212
 msgid "Without it, we wouldn’t be able to do any taxonomic search and it would be difficult to generate consistent statistics and maps."
-msgstr ""
+msgstr "若沒有它，我們將無法進行任何分類搜尋，也難以產生一致的統計數據與地圖。"
 
 #. type: Plain text
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:216
 msgid "As you can imagine, not everyone uses the same classifications or names.  This results in considerable variations in higher taxa and a large number of synonyms.  This process aims to bring all these names together and organize them."
-msgstr ""
+msgstr "可以想像，不是每個人使用的分類或名稱都一致，這造成高階分類階層出現不少差異，也產生大量同義名。這個比對過程的目的，就是把這些名稱整理歸納在一起。"
 
 #. type: Plain text
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:218
 #, no-wrap
 msgid "*How are the taxonomies generated?*\n"
-msgstr ""
+msgstr "*分類體系是如何產生的？*\n"
 
 #. type: Target for macro image
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:219
 #, no-wrap
 msgid "intro-to-gbif::ChecklistBank-04-07-2026_01_43_PM.png"
-msgstr ""
+msgstr "intro-to-gbif::ChecklistBank-04-07-2026_01_43_PM.png"
 
 #. type: Plain text
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:222
 msgid "https://www.catalogueoflife.org/[Catalogue of Life^] is a global index of species, which aims to provide a comprehensive and authoritative list of the world’s species. It is compiled from multiple taxonomic datasets and is updated regularly. The https://www.gbif.org/dataset/7ddf754f-d193-4cc9-b351-99906754a03b[eXtended Release^] (COL XR) builds on the Base Release by programmatically integrating additional data sources. It integrates information from over 58,000 overlapping taxonomic and nomenclatural global, regional, national and management data sources (checklists) as well as originating from digitised literature available in Catalogue of Life’s infrastructure https://www.checklistbank.org/[ChecklistBank^]."
-msgstr ""
+msgstr "https://www.catalogueoflife.org/[物種名錄^]是全球性的物種索引，目標是提供完整、權威的全球物種清單，彙整多個分類資料集並定期更新。https://www.gbif.org/dataset/7ddf754f-d193-4cc9-b351-99906754a03b[擴展版^]（COL XR）在基礎版之上，以程式化方式整合更多資料來源，匯集超過58,000個重疊的全球、區域、國家及管理層級分類與命名資料來源（名錄），並納入物種名錄基礎設施https://www.checklistbank.org/[ChecklistBank^]中數位化文獻的資料。"
 
 #. type: Plain text
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:224
 msgid "Note that many sequence-based occurrences have no Latin names but are named using species hypotheses (UNITE: fungi) or Barcode Index Numbers (iBOL: primarily animals). This is why adding these two major sources of stable OTUs to the latest backbone taxonomy significantly improves GBIF’s indexing functionality for sequence-based biodiversity data."
-msgstr ""
+msgstr "要留意的是，很多以序列為依據的出現紀錄並沒有拉丁學名，而是用物種假設（UNITE，真菌）或條碼索引號（iBOL，主要為動物）來命名。正因如此，把這兩大穩定OTU來源納入最新的分類骨幹，大幅提升了GBIF處理序列型生物多樣性資料的索引能力。"
 
 #. type: Plain text
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:226
 #, no-wrap
 msgid "*How are the taxonimic status' defined?*\n"
-msgstr ""
+msgstr "*分類學狀態是如何定義的？*\n"
 
 #. type: Target for macro image
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:227
 #, no-wrap
 msgid "intro-to-gbif::helianthusL.png"
-msgstr ""
+msgstr "intro-to-gbif::helianthusL.png"
 
 #. type: Plain text
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:230
 #, no-wrap
 msgid "*Accepted*: A taxonomically accepted, current name\n"
-msgstr ""
+msgstr "*接受名*：分類學上被接受、目前仍有效的名稱\n"
 
 #. type: Plain text
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:231
 #, no-wrap
 msgid "*Provisionally accepted*: Treated as accepted, but doubtful whether this is correct.\n"
-msgstr ""
+msgstr "*暫予接受名*：暫時視為已被接受，但正確性仍有疑慮。\n"
 
 #. type: Plain text
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:232
 #, no-wrap
 msgid "*Synonym*: Names which point unambiguously at one species (not specifying whether homo- or heterotypic).Synonyms, in the CoL sense, include also orthographic variants and published misspellings.\n"
-msgstr ""
+msgstr "*同義名*：明確指向同一物種的名稱（不區分同型或異型同義名）。在物種目錄的定義裡，同義名也涵蓋拼寫變體與已發表的誤拼名稱。\n"
 
 #. type: Plain text
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:233
 #, no-wrap
 msgid "*Ambiguous synonym*: Names which are ambiguous because they point at the current species and one or more others e.g. homonyms, pro-parte synonyms (in other words, names which appear more than in one place in the Catalogue).\n"
-msgstr ""
+msgstr "*模糊同義名*：同時指向現行物種及一個或多個其他物種，因而產生歧義的名稱，例如同名異義或部分同義名（也就是在目錄中出現在不只一個位置的名稱）。\n"
 
 #. type: Plain text
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:234
 #, no-wrap
 msgid "*Misapplied*: A misapplied name. Usually accompanied with an accordingTo on the synonym to indicate the source the misapplication can be found in.\n"
-msgstr ""
+msgstr "*誤用名*：遭到誤用的名稱，通常會在同義名欄位附上「依據」，標示該誤用情形的出處。\n"
 
 #. type: Plain text
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:235
 #, no-wrap
 msgid "*Bare name*: A name alone without any usage, neither a synonym nor a taxon.\n"
-msgstr ""
+msgstr "*裸名*：單獨存在、未曾實際使用過的名稱，既不是同義名，也不是正式的分類單元。\n"
 
 #. type: Title ==
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:236
 #, no-wrap
 msgid "GRSciColl"
-msgstr ""
+msgstr "全球科學典藏名錄"
 
 #. type: Plain text
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:239
 msgid "The Global Registry of Scientific Collections, or https://scientific-collections.gbif.org/[GRSciColl^], is a comprehensive and community-curated clearing house of information about scientific collections in the GBIF registry. By providing information about physical scientific collections—their content, location, contacts, associated institutions, and collection codes and identifiers—GRSciColl offers a resource for a wide range of uses by experts, researchers and members of broader society."
-msgstr ""
+msgstr "全球科學典藏登錄系統，即https://scientific-collections.gbif.org/[GRSciColl^]，是GBIF登錄系統中一套全面且由社群共同維護的科學典藏資訊交換平台。透過提供實體科學典藏的相關資訊——包括其內容、地點、聯絡方式、相關機構，以及典藏代碼與識別碼——GRSciColl為專家、研究人員及社會大眾提供了廣泛用途的資源。"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:243
 msgid "In this video (02:11), Marie Grosjean, GBIF Data Administrator, provides an introduction to GRSciColl."
-msgstr ""
+msgstr "在這部影片（02:11）中，GBIF資料管理員Marie Grosjean介紹了GRSciColl。"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:245
 msgid "If you are unable to watch the embedded Vimeo video, you can xref:attachment$getting_started_on_global_registry_of_scientific_collection_website_v1 _1080p.mp4[download] it locally (MP4 - 13.3 MB)."
-msgstr ""
+msgstr "如果你無法觀看嵌入的Vimeo影片，你可以xref:attachment$getting_started_on_global_registry_of_scientific_collection_website_v1 _1080p.mp4[下載]至本機（MP4 - 13.3 MB）。"
 
 #. type: Plain text
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:259
 msgid "A Digital Object Identifier, or DOI, is a https://www.iso.org/standard/88862.html[standard^], permanent identifier that provides an actionable, interoperable, persistent link to any entity.  The concept is that DOI differs from commonly used references like URL web links because it identifies an object itself as a first-class entity, not simply the place where the object is currently located."
-msgstr ""
+msgstr "數位物件識別碼（Digital Object Identifier，簡稱 DOI）是https://www.iso.org/standard/88862.html[標準^]所定義的一種永久識別碼，可為任何實體提供可操作、可互通且持久的連結。  其核心概念在於，DOI 與常見的 URL 網頁連結不同，因為它將物件本身視為一級實體來進行識別，而非僅僅標示該物件當前的所在位置。"
 
 #. type: Plain text
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:270
 msgid "GBIF assigns DOIs to all datasets and occurrence downloads.  When data is used, following DOI https://www.gbif.org/citation-guidelines[citation practice^] ensures an easy and consistent way of crediting dataset holders while also allowing for reproducibility.  The DOIs will always resolve to dataset or download pages, even if the underlying data is no longer available."
-msgstr ""
+msgstr "GBIF會為所有資料集與出現紀錄下載指定DOI。使用資料時，依照DOIhttps://www.gbif.org/citation-guidelines[引用規範^]，就能以簡便又一致的方式向資料集持有者致謝，同時也有利於可重現性。即使底層資料已不存在，這些DOI依然會連到該資料集或下載頁面。"
 
 #. type: Plain text
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:281
 msgid "Commonly use standards include:"
-msgstr ""
+msgstr "常見使用的標準包括："
 
 #. type: Plain text
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:298
 msgid "Note that the CC-BY-NC licence has a significant effect on the reusability of data. GBIF encourages data publishers to choose the most open option they can wherever possible. It is important to note that images are not subject to the same licence that is applied to the dataset and may have more restricted terms of use. Lastly, attribution/citation is a community norm, so even if the publishers has waived conditions for use, attribution is expected."
-msgstr ""
+msgstr "要注意，CC-BY-NC授權對資料的再利用性影響很大，GBIF鼓勵發布者在可行範圍內盡量選擇最開放的授權選項。另外要留意，圖片不一定適用與資料集相同的授權條款，使用條件可能更嚴格。最後，標示來源／引用是社群共識，即使發布者已放棄其他使用限制，仍應標示來源。"
 
 #. type: Target for macro image
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:307
 #, no-wrap
 msgid "intro-to-gbif::gofairlogo.svg"
-msgstr ""
+msgstr "intro-to-gbif::gofairlogo.svg"
 
 #. type: Target for macro image
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:309
 #, no-wrap
 msgid "intro-to-gbif::FairPrinciples2.png"
-msgstr ""
+msgstr "intro-to-gbif::FairPrinciples2.png"
 
 #. type: delimited block *
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:323
 msgid "The https://www.gbif.org/developer/summary[GBIF Portal API^] provides a machine readable interface (REST + JSON) and use the https://www.gbif.org/ipt[Integrated Publishing Toolkit^] (IPT) as trusted data repository."
-msgstr ""
+msgstr "https://www.gbif.org/developer/summary[GBIF入口網站API^]提供機器可讀的介面（REST + JSON），並採用https://www.gbif.org/ipt[整合發布工具^]（IPT）作為可信賴的資料儲存庫。"
 
 #. type: Title ==
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:361
 #, no-wrap
 msgid "Data metrics"
-msgstr ""
+msgstr "資料指標"
 
 #. type: Plain text
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:365
 msgid "In this section review the various metrics available for datasets."
-msgstr ""
+msgstr "本節將帶你瀏覽各種資料集相關的指標。"
 
 #. type: Plain text
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:367
 msgid "One of the many benefits of publishing data via GBIF is that, during the indexing process, GBIF analyses all datasets and produces https://www.gbif.org/analytics/global[metrics^] about them. These metrics are made available in several different ways:"
-msgstr ""
+msgstr "透過GBIF發布資料的好處之一，是GBIF會在索引過程中分析所有資料集，並產生相關的https://www.gbif.org/analytics/global[指標^]，而這些指標會以多種方式呈現："
 
 #. type: Plain text
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:369
 msgid "global trends"
-msgstr ""
+msgstr "全球趨勢"
 
 #. type: Plain text
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:370
 msgid "country pages"
-msgstr ""
+msgstr "各國頁面"
 
 #. type: Plain text
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:371
 msgid "dataset content statistics"
-msgstr ""
+msgstr "資料集內容統計"
 
 #. type: Plain text
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:372
 msgid "dataset download activity"
-msgstr ""
+msgstr "資料集下載活動"
 
 #. type: Plain text
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:374
 msgid "Participants and publishers can use this information to improve the quality of their datasets, e.g. by addressing issues detected during the indexing process. They can also use the access statistics as evidence of real user interest in their datasets and potential use of the published data."
-msgstr ""
+msgstr "參與方與發布者可以利用這些資訊改善資料集品質，例如修正索引過程中發現的問題，也可以把存取統計當作實際使用者感興趣、資料可能被運用的佐證。"
 
 #. type: Plain text
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:376
 #, no-wrap
 msgid "*Global data trends*\n"
-msgstr ""
+msgstr "*全球資料趨勢*\n"
 
 #. type: Plain text
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:378
