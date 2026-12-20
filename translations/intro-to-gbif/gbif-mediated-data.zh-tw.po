@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gbif-training-courses\n"
 "POT-Creation-Date: 2026-10-30 11:17+0000\n"
-"PO-Revision-Date: 2026-12-20 04:13\n"
+"PO-Revision-Date: 2026-12-20 06:53\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
@@ -1021,76 +1021,76 @@ msgstr "舉例來說，如果你的資料集是調查活動類型，可能也想
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:159
 msgid "You did a BioBlitz from start of Saturday to the end of Saturday, but at that range, you found that butterfly or that beetle at a specific time during that."
-msgstr ""
+msgstr "假設你從週六一早到週六結束進行了一場生物速查，在這段時間裡的某個特定時刻，你發現了那隻蝴蝶或甲蟲。"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:161
 msgid "That's an occurrence within the event of the BioBlitz."
-msgstr ""
+msgstr "這就是這場生物速查活動中的一筆出現紀錄。"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:163
 msgid "Or you might have media associated. You took pictures of the different insects you found during that time, or you might even have taken samples for DNA, and then you have identifications based on DNA."
-msgstr ""
+msgstr "或者你也可能附上相關的媒體資料，例如幫當時發現的昆蟲拍照，甚至採集DNA樣本，再根據DNA結果進行鑑定。"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:165
 msgid "And you might have a taxon core or a checklist, as I mentioned, where you have the distribution of the species covered."
-msgstr ""
+msgstr "你也可能有前面提到的分類階層核心表或名錄，裡面記載了所涵蓋物種的分布情形。"
 
 #. type: Target for macro image
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:166
 #, no-wrap
 msgid "intro-to-gbif::how-data-is-shared_Slide11.png"
-msgstr ""
+msgstr "intro-to-gbif::how-data-is-shared_Slide11.png"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:169
 #, no-wrap
 msgid "*Slide 11 - Missing fields?*\n"
-msgstr ""
+msgstr "*第 11 張投影片 - 缺少欄位？*\n"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:171
 msgid "Now, we have a lot of fields available on GBIF in which you can filter down and narrow your search for. But in some cases, you might not find the fields that you need for your analysis."
-msgstr ""
+msgstr "GBIF上有很多欄位可以用來篩選、縮小搜尋範圍，但有時候，你可能會找不到分析所需的欄位。"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:173
 msgid "If you would ever need such a field, the correct way of getting, well, at least starting the discussion of getting that field into GBIF would to be to go through TDWG and the Darwin Core standard."
-msgstr ""
+msgstr "如果真的需要這樣的欄位，正確的做法是透過TDWG與達爾文核心標準提出，至少先展開討論。"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:175
 msgid "You can propose new terms and changes to Darwin Core, but you have to be mindful that changing data standards is a community-driven process which requires a lot of engagement and patience because you need to discuss it with your peers, and you need to find a common ground for adding those data. So you have to consider whether the term already exists but would require an update, where the new term would best be placed. Is it taxon specific? Is it occurrence specific or event specific? Is it something to do with locations?"
-msgstr ""
+msgstr "你可以向達爾文核心提出新詞彙或變更建議，但要留意，改動資料標準是由社群共同推動的過程，需要充分的參與與耐心，因為必須和同儕討論、找出共識。所以得先想清楚：這個詞彙是不是已經存在、只是需要更新？新詞彙該放在哪裡——分類階層、出現紀錄還是調查活動？是否跟地點有關？"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:177
 msgid "And you also have to think about whether the term is better suited in an extension or in one of the core tables."
-msgstr ""
+msgstr "你還需要思考，這個詞彙究竟更適合放進擴充集，還是放進某個核心表。"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:179
 msgid "So many people are maybe not that aware of extensions to these core tables, but there's a lot of extensions out there to serve the community who wants to share data or use data."
-msgstr ""
+msgstr "很多人可能不太清楚這些核心表還有擴充集，但其實已經有不少擴充集，是為了服務想分享或使用資料的社群而設計的。"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:181
 msgid "So please familiarize yourself with them before you propose or change terms."
-msgstr ""
+msgstr "所以在提出新詞彙或要求變更之前，建議先熟悉這些既有的擴充集。"
 
 #. type: Target for macro image
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:182
 #, no-wrap
 msgid "intro-to-gbif::how-data-is-shared_Slide12.png"
-msgstr ""
+msgstr "intro-to-gbif::how-data-is-shared_Slide12.png"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:185
 #, no-wrap
 msgid "*Slide 12 - Dataset metadata*\n"
-msgstr ""
+msgstr "*投影片12－詮釋資料集*\n"
 
 #. type: delimited block =
 #: en/intro-to-gbif/modules/ROOT/pages/gbif-mediated-data.adoc:187
