@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gbif-training-courses\n"
 "POT-Creation-Date: 2026-06-01 04:26+0000\n"
-"PO-Revision-Date: 2026-12-25 16:18\n"
+"PO-Revision-Date: 2026-12-25 17:21\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
@@ -793,85 +793,85 @@ msgstr "「適用性」是主觀判斷，但資料品質的量測指標就客觀
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:179
 msgid "\"All data include error – there is no escaping it! It is knowing what the error is that is important, and knowing if the error is within acceptable limits for the purpose to which the data are to be put. (Chapman 2005)”"
-msgstr ""
+msgstr "「任何資料都難免有誤差，這是無可避免的事！重要的是了解誤差從何而來，並判斷這份誤差，對資料要達成的用途來說是否可以接受。（Chapman 2005）」"
 
 #. type: Target for macro image
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:180
 #, no-wrap
 msgid "foundations::foundations-data-quality-Slide12.png"
-msgstr ""
+msgstr "foundations::foundations-data-quality-Slide12.png"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:183
 #, no-wrap
 msgid "*Slide 12 - Measures of quality*\n"
-msgstr ""
+msgstr "*投影片12－資料品質量測*\n"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:187
 msgid "We can use two measures of quality, Correctness and Consistency, to help us to document these inherent errors in data.    Correctness, sometimes called accuracy, is “How close the recorded value is to the actual, real-world value”. "
-msgstr ""
+msgstr "我們可以用「正確性」與「一致性」這兩項品質量測指標，來記錄資料中這些難以避免的誤差 。正確性，有時也叫準確度，指的是「記錄下來的數值，與現實世界真實數值有多接近」。 "
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:191
 msgid "In this diagram accuracy is how close a given dot is to the centre of the target.    Consistency, sometimes called precision, is “How often you get it right”"
-msgstr ""
+msgstr "在這張圖裡，準確度就是某個點離靶心有多近； 一致性，有時也叫精確度，則是「你每次都答對的程度」"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:195
 msgid "In this diagram, precision is how close the dots are together irrespective of how close they are to the centre of the target.    These are measures of how well the data gatherer was able to capture the true value being investigated. Knowing these properties of your data will help you to understand the ways in which you can and cannot clean, validate and process the data."
-msgstr ""
+msgstr "在這張圖中，精確度指的是這些點彼此之間的接近程度，無論它們與靶心的距離為何。 這些都是用來衡量資料蒐集者捕捉所調查真實數值的能力好壞之量測指標。了解資料的這些特性，將有助於你理解可以及不可以用哪些方式來清理、驗證與處理資料。"
 
 #. type: Target for macro image
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:196
 #, no-wrap
 msgid "foundations::foundations-data-quality-Slide13.png"
-msgstr ""
+msgstr "foundations::foundations-data-quality-Slide13.png"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:199
 #, no-wrap
 msgid "*Slide 13 - Measures of quality - Accuracy vs precision*\n"
-msgstr ""
+msgstr "*投影片13－資料品質量測：準確度 vs. 精確度*\n"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:201
 msgid "This image provides a clear set of illustrations of accuracy and precision. This may be a good image to keep with you when you have to explain these concepts to others."
-msgstr ""
+msgstr "這張圖把準確度和精確度的概念解釋得很清楚，之後你要跟別人說明這些概念時，不妨留著備用。"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:203
 msgid "Image source: https://kaiserscience.files.wordpress.com/2015/09/precision_accuracy.png"
-msgstr ""
+msgstr "圖片來源：https://kaiserscience.files.wordpress.com/2015/09/precision_accuracy.png"
 
 #. type: Target for macro image
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:204
 #, no-wrap
 msgid "foundations::foundations-data-quality-Slide14.png"
-msgstr ""
+msgstr "foundations::foundations-data-quality-Slide14.png"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:207
 #, no-wrap
 msgid "*Slide 14 - Measures of quality correctness*\n"
-msgstr ""
+msgstr "*投影片14－資料品質量測：正確性*\n"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:211
 msgid "Let’s look at some examples of Correctness, or accuracy, and how it can help us think about the practicalities of data cleaning. Remember that Correctness is how close you are to the center of a target.    Let’s look at an example."
-msgstr ""
+msgstr "接下來看幾個「正確性」，也就是準確度的例子，看看它如何幫助我們思考資料清理的實際作法。記得，正確性就是你離靶心有多近。 來看個例子吧。"
 
 #. type: Target for macro image
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:212
 #, no-wrap
 msgid "foundations::foundations-data-quality-Slide15.png"
-msgstr ""
+msgstr "foundations::foundations-data-quality-Slide15.png"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:215
 #, no-wrap
 msgid "*Slide 15 - Measures of quality correctness - Example 1*\n"
-msgstr ""
+msgstr "*投影片15－資料品質量測：正確性－範例一*\n"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:221
