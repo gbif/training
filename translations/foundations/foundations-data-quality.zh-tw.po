@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gbif-training-courses\n"
 "POT-Creation-Date: 2026-06-01 04:26+0000\n"
-"PO-Revision-Date: 2026-10-20 08:21\n"
+"PO-Revision-Date: 2026-12-25 16:18\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
@@ -508,7 +508,7 @@ msgstr "資料品質 "
 #. type: Plain text
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:5
 msgid "This module provides an introduction to data quality."
-msgstr ""
+msgstr "本單元將簡要介紹資料品質的概念。"
 
 #. type: Title ==
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:6
@@ -519,276 +519,276 @@ msgstr "資料品質"
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:11
 msgid "In this video (12:26), you will review terminology used in this course."
-msgstr ""
+msgstr "在這部影片（12:26）中，會帶你複習本課程會用到的術語。"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:13
 msgid "If you are unable to watch the embedded video, you can xref:attachment$foundations-data_quality_v1-720p.mp4[download,opts=download] it locally. (MP4 - 56.4 MB)"
-msgstr ""
+msgstr "如果無法播放嵌入的影片，可以xref:attachment$foundations-data_quality_v1-720p.mp4[下載,opts=download]到本機觀看。（MP4，56.4 MB）"
 
 #. type: Target for macro image
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:30
 #, no-wrap
 msgid "foundations::foundations-data-quality-Slide1.png"
-msgstr ""
+msgstr "foundations::foundations-data-quality-Slide1.png"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:33
 #, no-wrap
 msgid "*Slide 1 - Foundations - Data Quality*\n"
-msgstr ""
+msgstr "*投影片1－基礎篇：資料品質*\n"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:35
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:48
 msgid "The two primary concepts that we will explore are Fitness for Use and Measures of Quality.  These two ideas will lay the foundation for more detailed data quality concepts and techniques in the future."
-msgstr ""
+msgstr "我們將探討的兩個主要概念是「適用性」與「品質量測」。這兩個概念將為日後更深入的資料品質概念與技術奠定基礎。"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:42
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:55
 msgid "Photo: GBIF: https://www.gbif.org/occurrence/2550045989 Ictinaetus malayesnsis (Temminck, 1822)  Rights holder: cupag_kelley License: http://creativeco...censes/by-nc/4.0/ Reference: https://www.inatu...g/photos/58972976"
-msgstr ""
+msgstr "照片：GBIF：https://www.gbif.org/occurrence/2550045989 Ictinaetus malayesnsis (Temminck, 1822) 版權持有者：cupag_kelley 授權條款：http://creativeco...censes/by-nc/4.0/ 參考來源：https://www.inatu...g/photos/58972976"
 
 #. type: Target for macro image
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:43
 #, no-wrap
 msgid "foundations::foundations-data-quality-Slide2.png"
-msgstr ""
+msgstr "foundations::foundations-data-quality-Slide2.png"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:46
 #, no-wrap
 msgid "*Slide 2 - Key concepts of data quality*\n"
-msgstr ""
+msgstr "*投影片2－資料品質的關鍵概念*\n"
 
 #. type: Target for macro image
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:56
 #, no-wrap
 msgid "foundations::foundations-data-quality-Slide3.png"
-msgstr ""
+msgstr "foundations::foundations-data-quality-Slide3.png"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:59
 #, no-wrap
 msgid "*Slide 3 - Data quality*\n"
-msgstr ""
+msgstr "*投影片3－資料品質*\n"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:63
 msgid "Before we begin, I’d like to take a moment to explain why data quality is important. Cleanliness is next to Godliness is an expression that we sometimes use to describe the importance of data quality. In this case, Godliness can be understood as holiness, and when something is holy it is considered by many to be worthy of our trust.    So, in the case of data quality, we are more likely to trust and to use data that has been cleaned and cared for."
-msgstr ""
+msgstr "在正式開始之前，先花點時間說明資料品質為什麼重要。我們有時會用「潔淨近乎聖潔」這句話，來比喻資料品質的重要性——「聖潔」可以理解為神聖，而神聖的事物往往被認為值得信賴。 同樣地，經過清理與妥善維護的資料，也更容易讓人信任並願意使用。"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:70
 msgid "Photo: GBIF: https://www.gbif.org/occurrence/2611012759 Rhododendron kasangiae D.G. Long & Rushforth Rights holder: Sangay Wangchuk License: http://creativeco...censes/by-nc/4.0/ Reference: https://www.inatu...g/photos/68350578"
-msgstr ""
+msgstr "照片：GBIF：https://www.gbif.org/occurrence/2611012759 Rhododendron kasangiae D.G. Long & Rushforth 版權持有者：Sangay Wangchuk 授權條款：http://creativeco...censes/by-nc/4.0/ 參考來源：https://www.inatu...g/photos/68350578"
 
 #. type: Target for macro image
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:71
 #, no-wrap
 msgid "foundations::foundations-data-quality-Slide4.png"
-msgstr ""
+msgstr "foundations::foundations-data-quality-Slide4.png"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:74
 #, no-wrap
 msgid "*Slide 4 - Data quality*\n"
-msgstr ""
+msgstr "*投影片4－資料品質*\n"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:80
 msgid "Stepping back into the domain of biodiversity informatics, the classic definition of data quality was coined in 2005 by Arthur Chapman. He wrote:   “data quality is related to use and cannot be assessed independently of the user. In a database, the data have no actual quality or value (Dalcin 2004); they only have potential value that is realized when someone uses the data to do something useful. Information quality relates to its ability to satisfy its customers and to meet customers’ needs (English 1999).” Arthur Chapman”   And so, for us, as individuals who are responsible for maintaining data, we want the data we publish to be as satisfying to all of our potential users as possible. To do this, we seek to provide the highest quality data."
-msgstr ""
+msgstr "回到生物多樣性資訊學的脈絡來看，資料品質的經典定義是Arthur Chapman在2005年提出的，他寫道 ：「資料品質與使用方式密不可分，無法脫離使用者單獨評估。資料庫裡的資料本身並沒有真正的品質或價值可言（Dalcin 2004）；它們只具備潛在價值，唯有被人用來做出有意義的事情，這份價值才會被實現出來。資訊品質，取決於它能多大程度滿足客戶、符合客戶的需求（English 1999）。」——Arthur Chapman 所以，身為負責維護資料的人，我們都希望自己發布的資料盡可能讓所有潛在使用者滿意，而要做到這一點，就必須致力於提供最高品質的資料。"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:87
 msgid "Photo: GBIF: https://www.gbif.org/occurrence/2634451942 Dendrochirus zebra (Cuvier, 1829)  Rights holder: Ryan Yue Wah Chan License: http://creativeco...censes/by-nc/4.0/ Reference: https://www.inatu...g/photos/76358738"
-msgstr ""
+msgstr "照片：GBIF：https://www.gbif.org/occurrence/2634451942 Dendrochirus zebra (Cuvier, 1829) 版權持有者：Ryan Yue Wah Chan 授權條款：http://creativeco...censes/by-nc/4.0/ 參考來源：https://www.inatu...g/photos/76358738"
 
 #. type: Target for macro image
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:88
 #, no-wrap
 msgid "foundations::foundations-data-quality-Slide5.png"
-msgstr ""
+msgstr "foundations::foundations-data-quality-Slide5.png"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:91
 #, no-wrap
 msgid "*Slide 5 - Data quality*\n"
-msgstr ""
+msgstr "*投影片5－資料品質*\n"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:95
 msgid "To help you to accomplish this task, we will explore Fitness for Use. We will also explore the Measures of Quality, specifically, Correctness and Consistency.    These are important concepts that you will need to know and be able to articulate about your own data or data that you maintain."
-msgstr ""
+msgstr "為了幫助你做到這一點，我們接下來會探討「適用性」，以及「品質量測」中特別重要的兩項——「正確性」與「一致性」。 這些都是你必須掌握、並能向他人說明自己資料狀況的重要概念。"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:102
 msgid "Photo: GBIF: https://www.gbif.org/occurrence/2238803261 Papilio paris Linnaeus, 1758 Rights holder: CheongWeei Gan License: http://creativeco...censes/by-nc/4.0/ Reference: https://www.inatu...g/photos/35832506"
-msgstr ""
+msgstr "照片：GBIF：https://www.gbif.org/occurrence/2238803261 Papilio paris Linnaeus, 1758 版權持有者：CheongWeei Gan 授權條款：http://creativeco...censes/by-nc/4.0/ 參考來源：https://www.inatu...g/photos/35832506"
 
 #. type: Target for macro image
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:103
 #, no-wrap
 msgid "foundations::foundations-data-quality-Slide6.png"
-msgstr ""
+msgstr "foundations::foundations-data-quality-Slide6.png"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:106
 #, no-wrap
 msgid "*Slide 6 - Fitness for use in the real world*\n"
-msgstr ""
+msgstr "*投影片6－現實世界中的適用性*\n"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:108
 msgid "Let’s begin with an example of Fitness for Use. A shoemaker creates a pair of clogs for the purpose of covering a person’s feet, just like those at the top of this image."
-msgstr ""
+msgstr "先來看一個「適用性」的例子：一位鞋匠做了一雙木屐，目的就是用來包住雙腳，就像圖片上方那雙鞋一樣。"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:110
 msgid "Image Reference: https://commons.wikimedia.org/wiki/File:Schuhmacher-1568.png"
-msgstr ""
+msgstr "圖片來源：https://commons.wikimedia.org/wiki/File:Schuhmacher-1568.png"
 
 #. type: Target for macro image
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:111
 #, no-wrap
 msgid "foundations::foundations-data-quality-Slide7.png"
-msgstr ""
+msgstr "foundations::foundations-data-quality-Slide7.png"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:114
 #, no-wrap
 msgid "*Slide 7 - Fitness for use in the real world*\n"
-msgstr ""
+msgstr "*投影片7－現實世界中的適用性*\n"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:118
 msgid "When the shoemaker made these shoes, did he know that this girl would use them for dancing?   Maybe."
-msgstr ""
+msgstr "鞋匠做這雙鞋的時候，他知道這個女孩會拿來跳舞嗎？ 也許知道吧。"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:120
 msgid "Image Reference: https://www.publicdomainpictures.net/en/view-image.php?image=157723&picture=&jazyk=CN"
-msgstr ""
+msgstr "圖片來源：https://www.publicdomainpictures.net/en/view-image.php?image=157723&picture=&jazyk=CN"
 
 #. type: Target for macro image
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:121
 #, no-wrap
 msgid "foundations::foundations-data-quality-Slide8.png"
-msgstr ""
+msgstr "foundations::foundations-data-quality-Slide8.png"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:124
 #, no-wrap
 msgid "*Slide 8 - Fitness for use in the real world*\n"
-msgstr ""
+msgstr "*投影片8－現實世界中的適用性*\n"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:130
 msgid "Do you think that the same shoemaker knew that a gardener might one day use the shoes as plant pots?   Maybe not.    Image Reference: Sharon Grant [https://www.flickr.com/photos/rondls_pics/4941594970/in/album-72157616943444786/]"
-msgstr ""
+msgstr "你認為同一位鞋匠知道有朝一日，一位園丁可能會把這雙鞋拿來當作花盆使用嗎？ 或許並不知道。  圖片來源：Sharon Grant [https://www.flickr.com/photos/rondls_pics/4941594970/in/album-72157616943444786/]"
 
 #. type: Target for macro image
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:131
 #, no-wrap
 msgid "foundations::foundations-data-quality-Slide9.png"
-msgstr ""
+msgstr "foundations::foundations-data-quality-Slide9.png"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:134
 #, no-wrap
 msgid "*Slide 9 - Fitness for use*\n"
-msgstr ""
+msgstr "*投影片9－適用性*\n"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:138
 msgid "We often hear people talk about data’s Fitness for Use in the ecological sciences, but what we need to remember is that data is not inherently good or bad. Rather it is the user of the data who gives data its value.    For example, for one person, data identified to the level of Genus may be sufficient to run predictive models of ecological niches. For a person studying a particular taxon, that same genus-level data will be much less useful than more detailed occurrences with subspecies information."
-msgstr ""
+msgstr "在生態科學領域，我們常聽到大家討論資料的「適用性」，但要記住的是：資料本身沒有絕對的好壞，真正賦予資料價值的，是使用資料的人。 舉例來說，鑑定到「屬」層級的資料，對某些人來說已經足夠用來建立生態棲位預測模型；但對研究特定分類群的人而言，同樣屬層級的資料，就遠不如含有亞種資訊的詳細出現紀錄來得實用。"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:145
 msgid "Photo: GBIF: https://www.gbif.org/occurrence/1621797237 Calotes mystaceus Duméril & Bibron, 1837 Rights holder: robbythai License: http://creativeco...censes/by-nc/4.0/ Reference: https://www.inatu...rg/photos/9949104"
-msgstr ""
+msgstr "照片：GBIF：https://www.gbif.org/occurrence/1621797237 Calotes mystaceus Duméril & Bibron, 1837 版權持有者：robbythai 授權條款：http://creativeco...censes/by-nc/4.0/ 參考來源：https://www.inatu...rg/photos/9949104"
 
 #. type: Target for macro image
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:146
 #, no-wrap
 msgid "foundations::foundations-data-quality-Slide10.png"
-msgstr ""
+msgstr "foundations::foundations-data-quality-Slide10.png"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:149
 #, no-wrap
 msgid "*Slide 10 - Fitness for use*\n"
-msgstr ""
+msgstr "*投影片10－適用性*\n"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:156
 msgid "So, what is Fitness for Use and how does it relate to data?   When Chapman discusses Fitness for Use, he says that once a dataset has been created and shared there are two primary perspectives on how those data might be used; the perspective of the creator and the perspective of the user.    To help somebody to decide if your data is trustworthy or useful enough for them to use, you have to understand your data and how to convey those data to the potential user. These are some of the important questions about the metadata, or characteristics of your data, that you should be able to answer and share with others:  "
-msgstr ""
+msgstr "那麼，什麼是「適用性」？它和資料又有什麼關係？ Chapman指出，一份資料集一旦建立並分享出去，看待它如何被使用，主要有兩種觀點：建立者的觀點，以及使用者的觀點。 要讓別人判斷你的資料夠不夠可信、值不值得使用，你得先充分了解自己的資料，並懂得如何把這些特性傳達給潛在使用者。以下幾個關於詮釋資料的問題，也就是資料的特性，你應該要能回答，也要能說給別人聽： "
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:157
 msgid "How Accessible are your data? How easily can someone access your data? People can’t use the data if they can’t find the data."
-msgstr ""
+msgstr "你的資料容易取得嗎？別人能不能輕鬆存取到？畢竟找不到的資料，就沒辦法被使用。"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:158
 msgid "How Accurate are your data? Can your data be trusted? For example, are your identifications current and were they made by known experts?"
-msgstr ""
+msgstr "你的資料有多準確？你的資料值得信賴嗎？舉例來說，你的鑑定結果是否是最新的，並且是由已知的專家所完成的？"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:159
 msgid "How Timely are they? When will the data be made available? How often are they updated?"
-msgstr ""
+msgstr "它們有多及時？資料何時會公開？多久更新一次？"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:160
 msgid "How Complete or Comprehensive are the data? Which parts of your dataset are documented fully? How well do the data cover a particular time, place, or domain?"
-msgstr ""
+msgstr "資料夠完整、夠全面嗎？資料集裡哪些部分記錄得最完整？在特定時間、地點或領域的涵蓋程度又如何？"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:161
 msgid "How Consistent are they? Is the data in each field always of the same type? Was the data collected using the same documented protocols?"
-msgstr ""
+msgstr "你的資料有多一致？每個欄位中的資料是否始終保持相同的型態？資料是否依照相同的、已記錄的收集規範進行收集？"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:162
 msgid "How Relevant are they? How similar is this dataset to others that have been used successfully for the same purpose?"
-msgstr ""
+msgstr "你的資料有多相關？這個資料集與其他已成功用於相同目的的資料集相比，有多相似？"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:163
 msgid "How Detailed are the data? How much resolution is there in your data? At what scale can they be used for mapping?"
-msgstr ""
+msgstr "你的資料有多詳細？資料的解析度如何？可用於製作地圖的比例或尺度為何？"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:164
 msgid "Is the data Easy to interpret? Is the dataset documented in a clear and concise way? If your documents are handwritten, are they legible?"
-msgstr ""
+msgstr "資料容易理解嗎？資料集是否以清楚、簡明的方式記錄？若文件為手寫形式，是否清晰可辨？"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:171
 msgid "Photo: GBIF: https://www.gbif.org/occurrence/1932569869 Amphidromus goldbergi Thach & F. Huber, 2018 Rights holder: Manual Caballer License: http://creativeco.../licenses/by/4.0/ Identifier: https://mediaphoto.mnhn.fr/media/1546617441086USKcRv3tfQkB8mZo"
-msgstr ""
+msgstr "照片：GBIF：https://www.gbif.org/occurrence/1932569869 Amphidromus goldbergi Thach & F. Huber, 2018 版權持有者：Manual Caballer 授權條款：http://creativeco.../licenses/by/4.0/ 識別碼：https://mediaphoto.mnhn.fr/media/1546617441086USKcRv3tfQkB8mZo"
 
 #. type: Target for macro image
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:172
 #, no-wrap
 msgid "foundations::foundations-data-quality-Slide11.png"
-msgstr ""
+msgstr "foundations::foundations-data-quality-Slide11.png"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:175
 #, no-wrap
 msgid "*Slide 11 - Measures of quality*\n"
-msgstr ""
+msgstr "*投影片11－資料品質量測*\n"
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:177
 msgid "While Fitness for Use is subjective, measures of data quality are much less so. Chapman states that:"
-msgstr ""
+msgstr "「適用性」是主觀判斷，但資料品質的量測指標就客觀多了。Chapman說："
 
 #. type: delimited block =
 #: en/foundations/modules/ROOT/pages/foundations-data-quality.adoc:179
