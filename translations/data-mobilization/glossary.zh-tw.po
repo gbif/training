@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gbif-training-courses\n"
 "POT-Creation-Date: 2026-04-11 19:21+0000\n"
-"PO-Revision-Date: 2026-12-25 15:15\n"
+"PO-Revision-Date: 2026-12-25 16:18\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Traditional\n"
 "Language: zh_TW\n"
@@ -73,7 +73,7 @@ msgstr "[[CC]]CC Licences"
 #: en/data-mobilization/modules/ROOT/pages/glossary.adoc:19
 #: en/intro-to-gbif/modules/ROOT/pages/glossary.adoc:16
 msgid "Creative Commons.  These are a series of licenses set up by the Creative Commons organization that enable sharing and reuse of creativity and knowledge through the provision of free legal tools.  Three of them can be assigned to GBIF-shared datasets: CC0, CC BY and CC BY-NC."
-msgstr ""
+msgstr "創用CC由創用CC組織制定的一系列授權條款，提供免費的法律工具，讓創意與知識得以分享及再利用。GBIF共享的資料集可套用其中三種：CC0、CC BY及CC BY-NC。"
 
 #. type: Labeled list
 #: en/data-mobilization/modules/ROOT/pages/glossary.adoc:20
@@ -91,57 +91,57 @@ msgstr "「控制詞彙」是用於特定欄位的可能值的受限制詞彙集
 #: en/intro-to-gbif/modules/ROOT/pages/glossary.adoc:17
 #, no-wrap
 msgid "[[DwC]]DwC"
-msgstr ""
+msgstr "[[DwC]]DwC"
 
 #. type: Plain text
 #: en/data-mobilization/modules/ROOT/pages/glossary.adoc:27
 #: en/intro-to-gbif/modules/ROOT/pages/glossary.adoc:19
 msgid "Darwin Core is a biodiversity data standard, maintained by TDWG & widely used within the GBIF community and partners.  It is a set of standardized terms (or field names) and their definitions, which are used to share biodiversity information."
-msgstr ""
+msgstr "達爾文核心標準是一個生物多樣性資料標準，由 TDWG 維護，在 GBIF 社群和合作夥伴中被廣泛使用。它是一組標準化的術語（或欄位名稱）及其定義，用於分享生物多樣性資訊。"
 
 #. type: Labeled list
 #: en/data-mobilization/modules/ROOT/pages/glossary.adoc:28
 #: en/intro-to-gbif/modules/ROOT/pages/glossary.adoc:20
 #, no-wrap
 msgid "[[DOI]]DOI"
-msgstr ""
+msgstr "[[DOI]]DOI"
 
 #. type: Plain text
 #: en/data-mobilization/modules/ROOT/pages/glossary.adoc:30
 #: en/intro-to-gbif/modules/ROOT/pages/glossary.adoc:22
 msgid "Digital Object Identifier.  A persistent identifier or handle used to uniquely identify objects. DOIs are in wide use mainly to identify academic, professional, and government information, such as journal articles, research reports and data sets, and official publications."
-msgstr ""
+msgstr "數位物件識別碼是一種永久識別碼，用來為物件提供唯一標識，廣泛應用於期刊論文、研究報告、資料集及官方出版品等學術、專業與政府資訊。"
 
 #. type: Labeled list
 #: en/data-mobilization/modules/ROOT/pages/glossary.adoc:31
 #: en/intro-to-gbif/modules/ROOT/pages/glossary.adoc:23
 #, no-wrap
 msgid "[[DwC-A]]DwC-A"
-msgstr ""
+msgstr "[[DwC-A]]DwC-A"
 
 #. type: Plain text
 #: en/data-mobilization/modules/ROOT/pages/glossary.adoc:34
 #: en/intro-to-gbif/modules/ROOT/pages/glossary.adoc:26
 msgid "Darwin Core Archive.  A compressed (zipped) file containing all the information needed to share with GBIF, for a particular resource.  Each zip contains three types of files:"
-msgstr ""
+msgstr "達爾文核心封存檔是一個壓縮（zip）檔，內含與GBIF共享某項資源所需的全部資訊，每個壓縮檔都包含三種檔案："
 
 #. type: Plain text
 #: en/data-mobilization/modules/ROOT/pages/glossary.adoc:35
 #: en/intro-to-gbif/modules/ROOT/pages/glossary.adoc:27
 msgid "the actual data, in one or more text files: occurrence.txt/event.txt/measurmentoffact.txt etc"
-msgstr ""
+msgstr "實際資料，放在一或多個文字檔中，例如occurrence.txt、event.txt、measurmentoffact.txt等"
 
 #. type: Plain text
 #: en/data-mobilization/modules/ROOT/pages/glossary.adoc:36
 #: en/intro-to-gbif/modules/ROOT/pages/glossary.adoc:28
 msgid "a mapping file: rtf.xml"
-msgstr ""
+msgstr "一個欄位對應檔：rtf.xml"
 
 #. type: Plain text
 #: en/data-mobilization/modules/ROOT/pages/glossary.adoc:39
 #: en/intro-to-gbif/modules/ROOT/pages/glossary.adoc:31
 msgid "a metadata (EML) file: eml.xml When you publish using the IPT, it creates a Darwin Core Archive, which is shared with GBIF.  Also, when you download data from the GBIF website you can choose a DwC-A format as well."
-msgstr ""
+msgstr "一個詮釋資料（EML）檔：eml.xml。使用IPT發布資料時，系統會自動建立達爾文核心封存檔並分享給GBIF；從GBIF網站下載資料時，也可以選擇DwC-A格式。"
 
 #. type: Labeled list
 #: en/data-mobilization/modules/ROOT/pages/glossary.adoc:40
@@ -159,13 +159,13 @@ msgstr "全球唯一識別碼"
 #: en/intro-to-gbif/modules/ROOT/pages/glossary.adoc:32
 #, no-wrap
 msgid "[[IPT]]IPT"
-msgstr ""
+msgstr "[[IPT]]IPT"
 
 #. type: Plain text
 #: en/data-mobilization/modules/ROOT/pages/glossary.adoc:46
 #: en/intro-to-gbif/modules/ROOT/pages/glossary.adoc:36
 msgid "Integrated Publishing Toolkit.  It is a free and open source web application (software) for publishing biodiversity data.  The software itself lives on a server (either at your institution or elsewhere) that must have access to the internet 24/7.  It is used to create and handle Darwin Core Archive files that can be shared and used by anyone including GBIF."
-msgstr ""
+msgstr "整合發布工具是一套免費的開放原始碼網頁應用程式，用來發布生物多樣性資料。這套軟體須安裝在一台全天候（24/7）連網的伺服器上（可以在你的機構或其他地方），用來建立及處理可供任何人（包括GBIF）共享使用的達爾文核心封存檔。"
 
 #. type: Labeled list
 #: en/data-mobilization/modules/ROOT/pages/glossary.adoc:47
@@ -194,39 +194,39 @@ msgstr "生命科學識別碼：它們是生物物件的永久性全球唯一識
 #: en/intro-to-gbif/modules/ROOT/pages/glossary.adoc:37
 #, no-wrap
 msgid "[[DP]]Data Publishing"
-msgstr ""
+msgstr "[[DP]]資料發布"
 
 #. type: Plain text
 #: en/data-mobilization/modules/ROOT/pages/glossary.adoc:54
 #: en/intro-to-gbif/modules/ROOT/pages/glossary.adoc:39
 msgid "With regards to GBIF we have a very specific definition of data publishing.  It refers to making biodiversity datasets publicly accessible and discoverable, in a standardized form, via an access point, typically a web address (a URL)."
-msgstr ""
+msgstr "就GBIF而言，我們對資料發布有一個非常明確的定義：它指的是以標準化形式，透過一個存取點（通常是網址URL），使生物多樣性資料集能公開存取並被發現。"
 
 #. type: Labeled list
 #: en/data-mobilization/modules/ROOT/pages/glossary.adoc:55
 #: en/intro-to-gbif/modules/ROOT/pages/glossary.adoc:40
 #, no-wrap
 msgid "[[resource]]Resource"
-msgstr ""
+msgstr "[[resource]]資源"
 
 #. type: Plain text
 #: en/data-mobilization/modules/ROOT/pages/glossary.adoc:56
 #: en/intro-to-gbif/modules/ROOT/pages/glossary.adoc:41
 msgid "A Resource is the collective term used to refer to a particular dataset and its metadata once it has been uploaded to an IPT instance."
-msgstr ""
+msgstr "資源是一個集合性用語，用來指稱某個特定資料集及其詮釋資料一旦上傳至IPT實例後的整體稱呼。"
 
 #. type: Labeled list
 #: en/data-mobilization/modules/ROOT/pages/glossary.adoc:57
 #: en/intro-to-gbif/modules/ROOT/pages/glossary.adoc:42
 #, no-wrap
 msgid "[[TDWG]]TDWG"
-msgstr ""
+msgstr "[[TDWG]]TDWG"
 
 #. type: Plain text
 #: en/data-mobilization/modules/ROOT/pages/glossary.adoc:58
 #: en/intro-to-gbif/modules/ROOT/pages/glossary.adoc:43
 msgid "Taxonomic Databases Working Group, now renamed Biodiversity Information Standards."
-msgstr ""
+msgstr "分類資料庫工作小組，現已更名為生物多樣性資訊標準。"
 
 #. type: Labeled list
 #: en/data-mobilization/modules/ROOT/pages/glossary.adoc:59
@@ -254,5 +254,5 @@ msgstr "通用唯一識別碼"
 #: en/data-mobilization/modules/ROOT/pages/glossary.adoc:63
 #: en/intro-to-gbif/modules/ROOT/pages/glossary.adoc:44
 msgid "<<<"
-msgstr ""
+msgstr "<<<"
 
